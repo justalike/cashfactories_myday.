@@ -1,0 +1,27 @@
+{
+  "name": "personal-day-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:api": "bun --hot server.ts",
+    "dev:web": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "bun server.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test tests"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "bun-types": "^1.2.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0"
+  }
+}
